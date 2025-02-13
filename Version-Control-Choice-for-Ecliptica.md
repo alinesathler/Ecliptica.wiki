@@ -1,5 +1,3 @@
-Wiki Article: Version Control Choice for Ecliptica
-
 Version Control System: Git & GitHub
 
 For Ecliptica, we are using Git for version control and GitHub for remote repository hosting.
